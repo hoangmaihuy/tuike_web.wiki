@@ -2,12 +2,12 @@
 - TEST: [http://elective-web-test.herokuapp.com/](http://elective-web-test.herokuapp.com/)
 - LIVE: [http://elective-web.herokuapp.com/](http://elective-web.herokuapp.com/)
 
-**Branches**: there are 3 importants branches
+**Branches**: there are 3 important branches
 - `master` for stable code, protected
 - `test` for testing your code, unprotected
 - `release` for deploying stable code, protected
 
-**Protected branch**: you can't directly push or merge to protected branch. All changes have to be reviewed by code owner (me) via a `pull request`.
+**Protected branch**: you can't directly push or merge to protected branch. All changes have to be reviewed by code owner (me) via a **pull request**.
 
 **Workflow** for developing new feature:
 - Check out new branch from `master`, branch name should be meaningful and describe new feature, like `login_page`, `search_class_page`,...

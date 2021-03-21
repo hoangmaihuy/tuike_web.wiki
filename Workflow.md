@@ -1,6 +1,6 @@
 **Enviroment**:
-- TEST: [http://elective-web-test.herokuapp.com/](http://elective-web-test.herokuapp.com/)
-- LIVE: [http://elective-web.herokuapp.com/](http://elective-web.herokuapp.com/)
+- TEST: [http://tuike-test.herokuapp.com/](http://elective-web-test.herokuapp.com/)
+- LIVE: [http://tuike.herokuapp.com/](http://elective-web.herokuapp.com/)
 
 **Branches**: there are 3 important branches
 - `master` for stable code, protected

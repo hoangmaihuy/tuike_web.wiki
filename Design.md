@@ -1,5 +1,3 @@
-# Tuike Web Design
-- [Tuike Web Design](#tuike-web-design)
   - [1. Page Design](#1-page-design)
     - [/index.html](#indexhtml)
     - [/courses](#courses)

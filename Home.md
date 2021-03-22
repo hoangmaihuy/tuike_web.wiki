@@ -1,1 +1,1 @@
-Welcome to the elective_web wiki!
+Welcome to the tuike_web wiki!
